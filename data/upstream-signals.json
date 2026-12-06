@@ -1,13 +1,14 @@
 {
-  "capturedAt": "2026-12-05T22:19:40.313Z",
+  "capturedAt": "2026-12-06T22:23:20.755Z",
   "sources": {
     "EPA_HSNO": {
       "status": "ok",
       "count": 8
     },
     "MPI_MRL": {
-      "status": "ok",
-      "count": 28
+      "status": "stale",
+      "count": 28,
+      "error": "https://www.mpi.govt.nz/consultations?cat=9 returned 500"
     }
   },
   "signals": [
