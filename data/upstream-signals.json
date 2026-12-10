@@ -1,13 +1,15 @@
 {
-  "capturedAt": "2026-12-09T01:18:56.973Z",
+  "capturedAt": "2026-12-10T05:43:06.682Z",
   "sources": {
     "EPA_HSNO": {
-      "status": "ok",
-      "count": 8
+      "status": "stale",
+      "count": 8,
+      "error": "https://www.epa.govt.nz/hazardous-substances/substance-approvals-and-group-standards/applying-for-a-new-approval/timeframes-to-process-a-new-application/ returned an unexpectedly small HTML response (212 bytes)"
     },
     "MPI_MRL": {
-      "status": "ok",
-      "count": 28
+      "status": "stale",
+      "count": 28,
+      "error": "https://www.mpi.govt.nz/consultations?cat=9 returned an unexpectedly small HTML response (212 bytes)"
     }
   },
   "signals": [
