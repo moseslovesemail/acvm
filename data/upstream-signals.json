@@ -1,5 +1,5 @@
 {
-  "capturedAt": "2026-12-31T21:25:15.301Z",
+  "capturedAt": "2027-01-01T21:42:20.282Z",
   "sources": {
     "EPA_HSNO": {
       "status": "ok",
@@ -185,7 +185,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "chlorine dioxide",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for chlorine dioxide.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "chlorine dioxide"
@@ -202,7 +202,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "sedaxane",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for sedaxane.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "sedaxane"
@@ -219,7 +219,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "spidoxamat",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for spidoxamat.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "spidoxamat"
@@ -236,7 +236,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "acetochlor",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for acetochlor.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "acetochlor"
@@ -253,7 +253,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "clomazone",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for clomazone.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "clomazone"
@@ -270,7 +270,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "cyntraniliprole",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for cyntraniliprole.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "cyntraniliprole"
@@ -287,7 +287,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "flufenacet",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for flufenacet.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "flufenacet"
@@ -304,7 +304,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "fluxapyroxad",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for fluxapyroxad.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "fluxapyroxad"
@@ -321,7 +321,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "isofetamid",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for isofetamid.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "isofetamid"
@@ -338,7 +338,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "mesotrione",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for mesotrione.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "mesotrione"
@@ -355,7 +355,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "azoxystrobin",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for azoxystrobin.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "azoxystrobin"
@@ -372,7 +372,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "fenhexamid",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for fenhexamid.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "fenhexamid"
@@ -389,7 +389,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "flonicamid",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for flonicamid.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "flonicamid"
@@ -406,7 +406,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "fluopyram",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for fluopyram.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "fluopyram"
@@ -423,7 +423,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "flupyradifurone",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for flupyradifurone.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "flupyradifurone"
@@ -440,7 +440,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "lufenuron",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for lufenuron.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "lufenuron"
@@ -457,7 +457,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "methoxyfenozide",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for methoxyfenozide.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "methoxyfenozide"
@@ -474,7 +474,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "penthiopyrad",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for penthiopyrad.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "penthiopyrad"
@@ -491,7 +491,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "sulfoxaflor",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for sulfoxaflor.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "sulfoxaflor"
@@ -508,7 +508,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "spirotetramat",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds: regulatory activity identified for spirotetramat.",
-      "eventDate": "2026-10-20",
+      "eventDate": "2027-10-20",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-2",
       "ingredients": [
         "spirotetramat"
@@ -525,7 +525,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "cefuroxime",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for cefuroxime.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "cefuroxime"
@@ -542,7 +542,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "chlorotoluron",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for chlorotoluron.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "chlorotoluron"
@@ -559,7 +559,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "enrofloxacin",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for enrofloxacin.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "enrofloxacin"
@@ -576,7 +576,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "2-phenylphenol",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for 2-phenylphenol.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "2-phenylphenol"
@@ -593,7 +593,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "marbofloxacin",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for marbofloxacin.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "marbofloxacin"
@@ -610,7 +610,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "nicarbazin",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for nicarbazin.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "nicarbazin"
@@ -627,7 +627,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "pendimethalin",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for pendimethalin.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "pendimethalin"
@@ -644,7 +644,7 @@
       "signalType": "MRL_ACTIVITY",
       "title": "sugar beet extract",
       "summary": "Proposals to amend the Food Notice: Maximum Residue Levels for Agricultural Compounds – April 2026: regulatory activity identified for sugar beet extract.",
-      "eventDate": "2026-04-13",
+      "eventDate": "2027-04-13",
       "sourceUrl": "https://www.mpi.govt.nz/consultations/proposals-to-amend-the-food-notice-maximum-residue-levels-for-agricultural-compounds-april-2026",
       "ingredients": [
         "sugar beet extract"
